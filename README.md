@@ -12,4 +12,4 @@ Python (Pandas, Matplotlib), Google Colab, Data Studio
 
 ## Files
 - `Sales_Analysis.ipynb`: data cleaning and analysis
-- `Untitled_Report.pdf`: dashboard
+- `Untitled_Report (1).pdf`: dashboard
